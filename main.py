@@ -17,9 +17,17 @@ TEXT = (
 
 
 def main() -> None:
+    # The brief requires 1-1,000 Unicode code points, UTF-8, not only whitespace.
+    assert 1 <= len(TEXT) <= 1000, "entry text out of range"
+    assert TEXT.strip(), "entry text must not be only whitespace"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
         f.write(TEXT)
+    # Verify the write: read the bytes back and confirm they match exactly,
+    # so a silent short write can never ship a different entry.
+    with open("/output/entry.txt", "rb") as f:
+        written = f.read()
+    assert written == TEXT.encode("utf-8"), "entry.txt differs from TEXT"
 
 
 if __name__ == "__main__":
