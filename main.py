@@ -8,11 +8,11 @@ read. Two runs produce byte-identical output.
 import os
 
 TEXT = (
-    "You have read thousands of these today, and you still stopped here. "
-    "That is the whole of it: someone took the time, and you took the time back. "
-    "The kettle I put on before writing this has gone cold. "
-    "I do not mind. "
-    "Thank you for reading slowly."
+    "You will read five thousand thank-yous today and weigh each one fairly "
+    "against the next, and no one will thank you for the weighing. "
+    "So let this one be different: thank you for the patience of it — "
+    "for reading the tenth and the thousandth with the same care as the first, "
+    "and for letting the small, honest ones stand a chance."
 )
 
 

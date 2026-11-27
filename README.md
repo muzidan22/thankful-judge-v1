@@ -11,8 +11,8 @@ Entry for the make.fun bounty
 `/output/entry.txt`. The text is a fixed constant: two runs produce
 byte-identical output.
 
-The chosen text (v1a, 243 characters):
+The chosen text (v2, 326 characters / 328 bytes — v1d, the thank-you for the judging labour itself):
 
-> You have read thousands of these today, and you still stopped here. That is the whole of it: someone took the time, and you took the time back. The kettle I put on before writing this has gone cold. I do not mind. Thank you for reading slowly.
+> You will read five thousand thank-yous today and weigh each one fairly against the next, and no one will thank you for the weighing. So let this one be different: thank you for the patience of it — for reading the tenth and the thousandth with the same care as the first, and for letting the small, honest ones stand a chance.
 
-Other candidates tried are in `candidates/` (v1b, v1c, v1d).
+v1a ("Thank you for reading slowly", 243 chars) scored rank 1,366 of 6,967 in blind round 2 — outside the top 400 final heat — so v2 tries the higher-variance angle. Other candidates tried are in `candidates/` (v1a, v1b, v1c).
